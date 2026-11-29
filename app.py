@@ -59,7 +59,7 @@ def extract_expense(message):
         url,
         headers=headers,
         json=payload,
-        timeout=30
+        timeout=90
     )
 
     response.raise_for_status()
